@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff3d77"/>
+      <stop offset="100%" style="stop-color:#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#g)"/>
+  <circle cx="200" cy="160" r="70" fill="white" opacity="0.9"/>
+  <ellipse cx="200" cy="320" rx="110" ry="70" fill="white" opacity="0.9"/>
+  <text x="200" y="395" font-family="Arial" font-size="16" fill="white" text-anchor="middle">Your Photo Here</text>
+</svg>
