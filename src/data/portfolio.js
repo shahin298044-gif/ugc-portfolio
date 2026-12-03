@@ -11,7 +11,7 @@ export const portfolioData = {
   description:
     "I'm a UGC (User Generated Content) Creator helping brands grow with real, relatable content. I create product reviews, unboxings, testimonials, and ad videos that perform on TikTok, Instagram Reels, and Facebook.",
   location: "Bangladesh",
-  profileImage: "/images/profile.svg", // Put your photo as public/images/profile.jpg
+  profileImage: "/images/profile.jpg", // Put your photo as public/images/profile.jpg
 
   // --- Contact Info ---
   whatsapp: "8801886298044", // Country code + number, no + sign
