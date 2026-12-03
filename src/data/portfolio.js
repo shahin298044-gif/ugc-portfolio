@@ -66,15 +66,15 @@ export const portfolioData = {
     },
     {
       id: 2,
-      title: "Fashion Unboxing",
-      category: "Fashion",
+      title: "Dite Ad",
+      category: "Food",
       type: "video",
       src: "/works/work2.mp4",
       description: "Unboxing + first impression",
     },
     {
       id: 3,
-      title: "Food Review Reel",
+      title: "Drink Ad",
       category: "Food",
       type: "video",
       description: "Viral food review content",
