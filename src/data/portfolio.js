@@ -58,12 +58,12 @@ export const portfolioData = {
   works: [
     {
       id: 1,
-      title: "Skincare Product Ad",
-      category: "Beauty",
+      title: "Glow Serum Review",
+      category: "Skincare",
       type: "video",
-      src: "/works/work1.mp4", // Your video filename here
+      src: "/works/work1.mp4",
       poster: "/images/work1.svg",
-      description: "30-second product demo ad",
+      description: "Honest 30-second review for a local skincare brand",
     },
     {
       id: 2,
