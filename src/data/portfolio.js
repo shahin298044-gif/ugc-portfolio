@@ -59,11 +59,11 @@ export const portfolioData = {
     {
       id: 1,
       title: "Glow Serum Review",
-      category: "Skincare",
+      category: "Skincare Product",
       type: "video",
       src: "/works/work1.mp4",
       poster: "/images/work1.svg",
-      description: "Honest 30-second review for a local skincare brand",
+      description: "Honest review for a local skincare brand",
     },
     {
       id: 2,
