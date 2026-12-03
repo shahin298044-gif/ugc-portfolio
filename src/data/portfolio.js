@@ -76,8 +76,9 @@ export const portfolioData = {
       id: 3,
       title: "Drink Ad",
       category: "Food",
-      src: "/works/work3.mp4",
       type: "video",
+      src: "/works/work3.mp4",
+      
       description: "Viral food review content",
     },
     {
