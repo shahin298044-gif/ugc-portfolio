@@ -99,7 +99,7 @@ export const portfolioData = {
     },
     {
       id: 6,
-      title: "App Promo Video",
+      title: "UGC Video",
       category: "App",
       type: "video",
       src: "/works/work6.mp4",
