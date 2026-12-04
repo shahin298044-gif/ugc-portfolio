@@ -94,6 +94,7 @@ export const portfolioData = {
       title: "Comarcial Ad",
       category: "Daily",
       type: "video",
+      src: "/works/work5.mp4",
       description: "ad",
     },
     {
@@ -102,7 +103,7 @@ export const portfolioData = {
       category: "App",
       type: "video",
       src: "/works/work6.mp4",
-      description: "Mobile app promotional video",
+      description: "Coca Cola promotional video",
     },
   ],
 
@@ -119,7 +120,7 @@ export const portfolioData = {
       text: "The UGC videos look so real and engaging that our ad campaign got outstanding results.",
     },
     {
-      name: "Tanvir Hasan",
+      name: "Alex",
       role: "E-commerce Seller",
       text: "The video made for my product got 50K views on TikTok! Highly recommended.",
     },
