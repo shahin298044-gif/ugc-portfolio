@@ -83,18 +83,18 @@ export const portfolioData = {
     },
     {
       id: 4,
-      title: "Tech Gadget Review",
-      category: "Tech",
+      title: "Review",
+      category: "Skincare",
       type: "video",
       src: "/works/work4.mp4",
       description: "Product testing video",
     },
     {
       id: 5,
-      title: "Fitness Product Ad",
-      category: "Fitness",
+      title: "Comarcial Ad",
+      category: "Daily",
       type: "video",
-      description: "Before / after story ad",
+      description: "ad",
     },
     {
       id: 6,
